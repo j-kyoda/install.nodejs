@@ -1,7 +1,7 @@
 #!/bin/sh
 # -*- coding: utf-8 -*-
 
-VER_STR="v26.13.1"
+VER_STR="v26.14.0"
 
 # install nodejs
 cd /usr/local/src
